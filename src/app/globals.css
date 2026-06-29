@@ -1,0 +1,110 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: #0e1119;
+  color: #f3ecdc;
+  font-family: "Inter", system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+@layer components {
+  .btn-gold {
+    @apply bg-gold text-ink border-none px-6 py-3 text-sm font-bold tracking-wide cursor-pointer uppercase transition;
+  }
+  .btn-gold:hover {
+    @apply bg-gold-light;
+  }
+  .btn-ghost {
+    @apply bg-transparent text-parchment px-6 py-3 text-sm font-semibold tracking-wide cursor-pointer uppercase transition;
+    border: 1px solid rgba(184, 146, 63, 0.5);
+  }
+  .btn-ghost:hover {
+    border-color: #b8923f;
+    @apply text-gold-light;
+  }
+  .btn-add {
+    @apply bg-transparent text-gold-light px-4 py-2 text-[13px] font-semibold cursor-pointer transition;
+    border: 1px solid #b8923f;
+  }
+  .btn-add:hover {
+    @apply bg-gold text-ink;
+  }
+  .navlink {
+    @apply bg-transparent border-none text-parchment text-sm cursor-pointer px-3 py-2 transition;
+    letter-spacing: 0.5px;
+    opacity: 0.85;
+  }
+  .navlink:hover {
+    opacity: 1;
+    @apply text-gold-light;
+  }
+  .cartbtn {
+    @apply bg-transparent text-gold-light px-4 py-2 text-sm cursor-pointer transition;
+    border: 1px solid #b8923f;
+    letter-spacing: 0.5px;
+  }
+  .cartbtn:hover {
+    @apply bg-gold text-ink;
+  }
+  .chip {
+    @apply bg-transparent px-[18px] py-2 text-[13.5px] cursor-pointer transition;
+    border: 1px solid rgba(184, 146, 63, 0.35);
+    color: #c9bfa6;
+    letter-spacing: 0.5px;
+  }
+  .chip:hover {
+    border-color: #b8923f;
+    @apply text-gold-light;
+  }
+  .chip-on {
+    @apply bg-gold text-ink font-semibold;
+    border-color: #b8923f;
+  }
+  .inp {
+    @apply bg-ink text-parchment px-[15px] py-[13px] text-sm w-full;
+    border: 1px solid rgba(184, 146, 63, 0.3);
+    font-family: inherit;
+  }
+  .inp:focus {
+    outline: none;
+    border-color: #b8923f;
+  }
+  .inp::placeholder {
+    color: #6e6856;
+  }
+  .back {
+    @apply bg-transparent border-none text-gold-light cursor-pointer text-sm p-0;
+    margin-bottom: 22px;
+  }
+  .back:hover {
+    text-decoration: underline;
+  }
+  .card {
+    @apply bg-ink-soft transition overflow-hidden;
+    border: 1px solid rgba(184, 146, 63, 0.2);
+  }
+  .card:hover {
+    border-color: #b8923f;
+    transform: translateY(-3px);
+  }
+  .link-quiet {
+    @apply bg-transparent border-none text-slate2 cursor-pointer text-[13px] w-full underline;
+    margin-top: 12px;
+  }
+}
+
+@media (max-width: 860px) {
+  .card:hover {
+    transform: none;
+  }
+}
